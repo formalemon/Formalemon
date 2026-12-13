@@ -1,53 +1,43 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Anshul Kumar, data engineer at V4C.ai" src="assets/banner-dark.svg" width="100%">
+</picture>
 
-<h1 align="center">Hi! 👋 I'm Anshul Kumar</h1>
-<h3 align="center">Data Science Enthusiast | Software Developer</h3>
+I'm a data engineer at [V4C.ai](https://www.v4c.ai), a data and AI
+consultancy built around Databricks. Before that I was a data extraction
+engineer at Relu Consultancy.
 
----
+In my own time I build things I'd want to use, and I like them to look as
+if someone cared.
 
-<img align="left" src="https://img.shields.io/github/stars/formalemon?style=social" alt="stars">
-<img align="right" src="https://profile-counter.glitch.me/formalemon/count.svg" alt="formalemon :: Visitor's Count" width="15%" />
-<br />
+### Things I've made
 
-<!-- Image -->
-<img align="right" height="160px" src="https://media.tenor.com/7bAOdcsuSuwAAAAM/rain-anime.gif" alt="Raining animation" />
+| | |
+| --- | --- |
+| **[kirei](https://formalemon.github.io/kirei/)** · [code](https://github.com/formalemon/kirei) | A whole desktop for Arch Linux and niri, built as one piece in Rust: the bar, notifications, launcher, lock screen, file manager, viewer, and more, in one design language. And a cat that lives on the bar. |
+| **[MNIST, done properly](https://formalemon.github.io/MNIST/)** · [code](https://github.com/formalemon/MNIST) | Draw a digit and two networks read it live in your browser: my 2023 college MLP, and the CNN that fixes it. 99.5% on MNIST, 98.9% on messy handwriting, where the MLP manages 58%. |
+| **[Doodles](https://formalemon.github.io/Doodles/)** · [code](https://github.com/formalemon/Doodles) | Doodle something and a small CNN, trained on half a million Quick, Draw! doodles, guesses which of 50 things it is while you draw. |
+| **[pixxel-board](https://formalemon.github.io/pixxel-board/)** · [code](https://github.com/formalemon/pixxel-board) | Draw pixel art in the browser. |
+| **[Steganography](https://formalemon.github.io/Steganography/)** · [code](https://github.com/formalemon/Steganography) | Hide a password-protected message in the lowest bits of a picture's pixels, in the browser or with the 2023 Python app; each reads the other's pictures. |
 
-<!-- Bio -->
-- 🔭 Currently a Data Extraction Engineer at ReluConsultancy
-- 🌱 Exploring new technologies and frameworks
-- 💬 Let's talk about Python, Data Science, and how Rust is superior!
-- 📄 Know about my experiences on [LinkedIn](https://www.linkedin.com/in/ansh310)
-- 🧑‍🎓 Draw a pixel art for yourself [here](https://formalemon.github.io/pixxel-board/)
+### Publications
 
----
+- **[Predicting Diseases with Symptom Data using Machine Learning](https://ieeexplore.ieee.org/abstract/document/10351393)**, CISCT 2023
+- **[Sentiment Analysis on Amazon Electronics Product Reviews using ML](https://ieeexplore.ieee.org/abstract/document/10353467)**, GCAT 2023
 
-### 🛠 Major Tech!
+### What I work with
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/sql-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Rust](https://img.shields.io/badge/rust-000000?style=flat-square&logo=rust&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![PyTorch](https://img.shields.io/badge/pytorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/tensorflow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Arch Linux](https://img.shields.io/badge/arch_linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white)
+![Neovim](https://img.shields.io/badge/neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
+![Git](https://img.shields.io/badge/git-F05033?style=flat-square&logo=git&logoColor=white)
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-
-![Arch](https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=fff&style=for-the-badge)
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Neovim](https://img.shields.io/badge/NeoVim-%2357A143.svg?&style=for-the-badge&logo=neovim&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-### 📝 Publications
-
-- **[Predicting Diseases with Symptom Data using Machine Learning](https://ieeexplore.ieee.org/abstract/document/10351393)**
-    > Presented at CISCT 2023.
-
-- **[Sentiment Analysis on Amazon Electronics Product Reviews using ML](https://ieeexplore.ieee.org/abstract/document/10353467)**
-    > Presented at GCAT 2023.
-
-
+[LinkedIn](https://www.linkedin.com/in/ansh310)
