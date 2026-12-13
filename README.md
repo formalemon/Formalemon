@@ -31,7 +31,6 @@ if someone cared.
 ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![SQL](https://img.shields.io/badge/sql-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Rust](https://img.shields.io/badge/rust-000000?style=flat-square&logo=rust&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![PyTorch](https://img.shields.io/badge/pytorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
@@ -40,4 +39,4 @@ if someone cared.
 ![Neovim](https://img.shields.io/badge/neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
 ![Git](https://img.shields.io/badge/git-F05033?style=flat-square&logo=git&logoColor=white)
 
-[LinkedIn](https://www.linkedin.com/in/ansh310)
+[LinkedIn](https://www.linkedin.com/in/anshul-kr)
